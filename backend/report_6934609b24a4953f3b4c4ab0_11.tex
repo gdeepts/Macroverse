@@ -1,0 +1,36 @@
+
+\documentclass{article}
+\usepackage{pgfplots}
+\usepackage{pgf-pie}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+\pgfplotsset{compat=1.18}
+
+\begin{document}
+
+\section*{Monthly Health Report - Month 12}
+
+\textbf{Overview:} Your food log for the month indicates a complete absence of logged food intake. This means no calories, protein, carbohydrates, or fats were recorded. This is a significant deviation from typical adult nutritional needs.\\
+
+\textbf{Recommendations:} It is crucial to begin logging your food intake consistently.  Your current log shows zero consumption, which is not sustainable or healthy. You need to aim for approximately 2000 calories, 50g of protein, 250g of carbohydrates, and 70g of fats per day. Please start by recording all meals and snacks to get a clear picture of your actual dietary habits and to identify areas for improvement.\\
+
+\textbf{High Consumption:} No food items were logged, so there is no high consumption to report.\\
+
+\textbf{Low Consumption:} All macronutrient categories (Calories, Protein, Carbs, Fats) are at extremely low consumption levels (zero), falling far below the recommended daily averages. This needs immediate attention to ensure basic nutritional needs are met.\\
+
+\subsection*{Macronutrient Distribution (Pie Chart)}
+\begin{tikzpicture}
+  \pie[color={blue!50, green!50, red!50}, radius=3, text=legend]{0/Protein, 0/Carbs, 0/Fats}
+\end{tikzpicture}
+
+\subsection*{Daily Calorie Intake (Line Chart)}
+\begin{tikzpicture}
+  \begin{axis}[xlabel=Day, ylabel=Calories, grid=major]
+    \addplot coordinates {
+      (1, 0)
+    };
+  \end{axis}
+\end{tikzpicture}
+
+\end{document}
+    
